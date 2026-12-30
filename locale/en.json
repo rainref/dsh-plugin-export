@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Offline migration",
+    "description": "Export self-contained DSH plugin ZIPs with a native directory picker and shortcuts to open the output location. Optional source-machine downloads fill missing dependencies in isolation without lifecycle scripts; the destination stays offline. Accounts, secrets, configuration and sessions are excluded; native modules require a matching OS and CPU architecture."
+  }
+}

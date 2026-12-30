@@ -1,0 +1,13 @@
+# Dependencies and generated archives
+node_modules/
+dist/
+*.tgz
+
+# Local runtime and agent state
+.agent-teams/
+.ptc-repl*
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
