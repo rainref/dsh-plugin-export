@@ -1,12 +1,12 @@
 /**
- * dsh-offline-export browser client.
+ * dsh-plugin-export browser client.
  *
  * A single-column settings page for exporting installed plugins as an offline
  * archive and explicitly inspecting an archive before importing it. The Host
  * owns archive creation, validation, and profile changes.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-offline-export',
+  id: 'dsh-plugin-export',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

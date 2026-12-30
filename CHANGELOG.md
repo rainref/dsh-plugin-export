@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- Rename the plugin package (npm name, DSH bundle name, Host export and Client module id) from `dsh-offline-export` to `dsh-plugin-export`, matching the GitHub repository.
+- Note: profiles upgrading from the linked `dsh-offline-export` package should remove the old bundle and install the new package once.
+
 ## 1.2.0
 
 - Add a Host-native output directory picker and controls to open the output directory or locate an exported archive.

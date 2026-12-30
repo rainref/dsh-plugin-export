@@ -1,4 +1,4 @@
 - insert:
     - id: offline-export
-      name: dsh-offline-export
+      name: dsh-plugin-export
       config: {}

@@ -1,6 +1,6 @@
 {
-  "name": "dsh-offline-export",
-  "version": "1.2.0",
+  "name": "dsh-plugin-export",
+  "version": "1.3.0",
   "private": true,
   "description": "自包含 DSH 插件迁移：源机可联网补齐缺失依赖，携带完整运行依赖、SHA-256 和跨平台一键离线安装器。",
   "type": "module",

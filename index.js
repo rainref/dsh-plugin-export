@@ -18,10 +18,10 @@ import {
 import { createDependencyDownloader } from './lib/download.mjs';
 import { openOutputPath } from './lib/open-path.mjs';
 
-export const name = 'dsh-offline-export';
+export const name = 'dsh-plugin-export';
 export const inject = ['tools'];
 
-const PKG = 'dsh-offline-export';
+const PKG = 'dsh-plugin-export';
 const ROUTE = '/offline-export';
 const MAX_REQUEST_BYTES = 540 * 1024 * 1024;
 const selfDir = dirname(fileURLToPath(import.meta.url));
@@ -398,7 +398,7 @@ export function apply(ctx) {
       }
       return jsonResponse(res, 404, { ok: false, error: 'not_found' });
     } catch (error) {
-      ctx.logger?.warn?.(`[dsh-offline-export] ${String(error?.message ?? error)}`);
+      ctx.logger?.warn?.(`[dsh-plugin-export] ${String(error?.message ?? error)}`);
       return jsonResponse(res, 400, { ok: false, error: String(error?.message ?? error) });
     }
   };

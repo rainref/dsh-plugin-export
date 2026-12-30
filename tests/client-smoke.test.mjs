@@ -98,7 +98,7 @@ test('client smoke: module, localized settings section, and DOM-free first frame
   });
 
   assert.ok(definition, 'module loader registration was called');
-  assert.equal(definition.id, 'dsh-offline-export');
+  assert.equal(definition.id, 'dsh-plugin-export');
   const mod = definition.factory((id) => {
     if (id === 'react') return React;
     throw new Error(`unexpected require: ${id}`);

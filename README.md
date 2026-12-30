@@ -2,7 +2,7 @@
 
 将dsh插件导出为离线安装包
 
-> 仓库：[rainref/dsh-plugin-export](https://github.com/rainref/dsh-plugin-export) · 插件包名：`dsh-offline-export` · MIT
+> 仓库：[rainref/dsh-plugin-export](https://github.com/rainref/dsh-plugin-export) · 插件包名：`dsh-plugin-export` · MIT
 
 把当前 DSH profile 中已安装的插件导出为**真正自包含**的 `.dsh-offline.zip`：插件本体、非 Host 运行依赖、依赖图、逐文件 SHA-256 和一键安装器都在包内。优先使用本机已安装依赖；只有实际缺包且开启“联网补齐”时，才在源机访问 npm。不会执行第三方打包或依赖安装脚本。
 
